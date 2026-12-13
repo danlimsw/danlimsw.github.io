@@ -4,7 +4,7 @@ title: "Join us!"
 author_profile: true
 ---
 
-We are looking for founding adventurers at all levels, especially Ph.D. candidates. Success not guaranteed; scientific excitement inevitable. Sounds like you? [Contact us here.](https://forms.gle/pw33Vd5LuwgMVA4NA)
+<!-- We are looking for founding adventurers at all levels, especially Ph.D. candidates. Success not guaranteed; scientific excitement inevitable. Sounds like you? [Contact us here.](https://forms.gle/pw33Vd5LuwgMVA4NA)
 
 Candidates that seek admission for the August 2027 start date should submit an inquiry [here](https://forms.gle/pw33Vd5LuwgMVA4NA) and also apply directly to [NTU MAE Admissions](https://www.ntu.edu.sg/education/graduate-programme/mae-phd).
 
@@ -59,7 +59,7 @@ A fully funded Ph.D. position is available for the design and development of an 
 - Lab culture: The Lim Lab values curiosity, experimentation, and a healthy work-life balance. Group members have regular one-to-one meetings for guidance and mentorship, support for conference travel, and a compassionate, collaborative environment.
 - Shortlisted candidates will be invited for a video call and guided through the official NTU application and scholarship process.
 - Ph.D. candidates must have or be completing a STEM undergraduate degree and have professional/native English fluency.
-- All Ph.D. candidates are expected to develop **both** computational and experimental research skills, hence all projects will include both computational and experimental components. 
+- All Ph.D. candidates are expected to develop **both** computational and experimental research skills, hence all projects will include both computational and experimental components.  -->
 
 # Funding and scholarships
 
