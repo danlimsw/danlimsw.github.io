@@ -30,11 +30,11 @@ The Lim Lab is in its founding phase, with active recruitment across training le
 - **Role:** Postdoctoral Researcher  
 - **Research area:** To be announced
 
-## Open positions
+<!-- ## Open positions
 
 We welcome applications from final-year undergraduates, Master's students, PhD candidates, and research staff. If your interests align with translational imaging and diagnostic technologies, we encourage you to apply.
 
-- [Openings and application details](/join/)
+- [Openings and application details](/join/) -->
 
 ## Group culture and mentoring expectations
 
